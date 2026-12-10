@@ -3,7 +3,7 @@
 
 void main()
 {
-    char password[100] = "ABC";
+    char password[10] = "ABC";
     char input[10];
     int status;
 
