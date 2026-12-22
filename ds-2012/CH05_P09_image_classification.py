@@ -19,7 +19,7 @@ test_imgs = ["./assets/test.jpg","./assets/a.jpg"]
 
 # 2. Configuration
 IMG_SIZE = 128
-MAX_IMAGES = 2000
+MAX_IMAGES = 5000
 BATCH_SIZE = 64
 EPOCHS = 15
 
